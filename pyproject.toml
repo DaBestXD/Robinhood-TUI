@@ -1,0 +1,9 @@
+[project]
+name = "meow-tui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "meow-meow-hood>=0.2.0",
+]
